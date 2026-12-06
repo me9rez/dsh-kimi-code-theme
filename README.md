@@ -37,13 +37,15 @@
 
 ## 安装
 
-1. 克隆仓库：
+不需要 clone 仓库。在 DSH 侧栏打开 **插件 → 添加插件 → 安装第三方插件**，直接填入 Git 仓库 spec：
 
-   ```bash
-   git clone https://github.com/me9rez/dsh-kimi-code-theme.git
-   ```
+```text
+github:me9rez/dsh-kimi-code-theme
+```
 
-2. 在 DSH 的 **插件管理 → 添加插件** 中选择克隆后的目录；或让 Agent 使用 `plugin_manager` 的 `install_bundle`，以该目录的绝对路径安装。
+也可以填完整 Git 地址，例如 `https://github.com/me9rez/dsh-kimi-code-theme`、`git+https://github.com/me9rez/dsh-kimi-code-theme.git` 或 `git@github.com:me9rez/dsh-kimi-code-theme.git`。
+
+让 Agent 安装时，使用 `plugin_manager` 的 `install_bundle`，`target` 传上面任意一种 spec 即可。
 
 安装后若界面没有变化，刷新 Web 页面即可。
 

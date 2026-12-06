@@ -39,13 +39,21 @@ Fonts are deliberately untouched — `dsh-better-fonts` owns the type stack.
 
 ## Install
 
-```bash
-git clone https://github.com/me9rez/dsh-kimi-code-theme.git
+No clone needed. In DSH open **Plugins → Add plugin → Install third-party plugin**
+and enter the Git spec directly:
+
+```text
+github:me9rez/dsh-kimi-code-theme
 ```
 
-Then choose **Plugins → Add plugin** in DSH and select the cloned directory, or
-ask an Agent to call `plugin_manager` `install_bundle` with that absolute path.
-Refresh the Web page if the theme does not appear immediately.
+A full Git address works too, for example
+`https://github.com/me9rez/dsh-kimi-code-theme`,
+`git+https://github.com/me9rez/dsh-kimi-code-theme.git`, or
+`git@github.com:me9rez/dsh-kimi-code-theme.git`.
+
+An Agent can install it with `plugin_manager` `install_bundle`, passing any of
+those specs as `target`. Refresh the Web page if the theme does not appear
+immediately.
 
 Disable or remove the plugin to return to the stock palette.
 
