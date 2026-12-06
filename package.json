@@ -1,0 +1,45 @@
+{
+  "name": "dsh-kimi-code-theme",
+  "version": "0.2.0",
+  "description": "Kimi Code look for the DeepSeek Harness web GUI: neutral surface ladder, blue accent, tighter corner radii, Shiki syntax colors, a 760px conversation column, a 32px composer shell, and a quieter header.",
+  "license": "MIT",
+  "author": "dsh-kimi-code-theme",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "theme",
+    "kimi-code",
+    "palette"
+  ],
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "check": "node --check index.js && node --check client.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

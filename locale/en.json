@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Kimi Code theme",
+    "description": "Restyles the harness palette, surfaces, corner radii, and blue accent after Kimi Code, and matches Kimi's geometry: a 760px conversation column, a 32px composer shell, and a quieter header. Light and Dark appearance map to Kimi's light and dark palettes; fonts stay with dsh-better-fonts. Turn the plugin off to get the stock look back."
+  }
+}

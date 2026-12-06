@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Kimi Code 主题",
+    "description": "把 DSH 的配色、表面层级、圆角和蓝色强调换成 Kimi Code 风格，并采用 Kimi 的比例：聊天列 760px、输入框 32px 大圆角、更薄的头部。外观设置里的「浅色」「深色」分别对应 Kimi 的浅色与深色配色；字体仍由 dsh-better-fonts 负责。关闭插件即可恢复默认外观。"
+  }
+}
